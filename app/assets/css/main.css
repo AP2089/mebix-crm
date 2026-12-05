@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #12161c;
+  --color-ink-soft: #1c222b;
+  --color-moss: #3d5a45;
+  --color-moss-soft: #4f7359;
+  --color-copper: #b87333;
+  --color-copper-soft: #c98a4f;
+  --color-mist: #d5d8dc;
+  --color-paper: #f3f1ec;
+  --color-paper-deep: #e8e4dc;
+  --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-moss/20 text-ink;
+  }
+}
+
+@layer utilities {
+  .crm-grain {
+    background-image:
+      radial-gradient(ellipse 70% 50% at 90% 0%, rgba(184, 115, 51, 0.12), transparent 55%),
+      radial-gradient(ellipse 50% 40% at 0% 100%, rgba(61, 90, 69, 0.1), transparent 50%);
+  }
+
+  .animate-fade-up {
+    animation: fade-up 0.55s ease-out both;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.4s ease-out both;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

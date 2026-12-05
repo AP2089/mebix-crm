@@ -1,0 +1,27 @@
+{
+  "name": "crm",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --host 0.0.0.0 --port 3002",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^1.0.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vee-validate/zod": "^4.15.1",
+    "echarts": "^6.1.0",
+    "nuxt": "^4.7.1",
+    "pinia": "^4.1.0",
+    "socket.io-client": "^4.8.4",
+    "tailwindcss": "^4.3.5",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.46",
+    "vue-echarts": "^8.3.2",
+    "vue-router": "^5.5.3",
+    "zod": "^3.25.76"
+  }
+}
